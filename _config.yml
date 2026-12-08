@@ -7,26 +7,26 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Satya Prakash"
+title                    : "Jiban Jati"
 title_separator          : "-"
-name                     : &name "Satya Prakash Nayak"
-description              : &description "Satya Prakash's personal website"
-url                      : https://satya2009rta.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+name                     : &name "Jiban Jati"
+description              : &description "Jiban Jati's personal website"
+url                      : https://chiku14rta.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "satya2009rta/satya2009rta.github.io"
+repository               : "chiku14rta/chiku14rta.github.io"
 
 # Site Author
 author:
-  name             : "Satya Prakash Nayak"
-  avatar           : "dp.jpg"
+  name             : "Jiban Jati"
+  avatar           : "dp.jpeg"
   icon             : "icon.png"
-  bio              : "Postdoctoral researcher at ISTA"
-  location         : "Klosterneuburg, Austria"
+  bio              : "Mechanical Engineering Student at NIT Rourkela"
+  location         : "SD Hall of Residence, NIT Rourkela, Odisha, India"
   phone            :  
-  email            : "satya.nayak@ist.ac.at"
-  github           : "satya2009rta"
-  googlescholar    : "https://scholar.google.com/citations?hl=en&user=SG0LVmYAAAAJ"
-  orcid            : "https://orcid.org/0000-0002-4407-8681"
+  email            : "chiku14rta@gmail.com"
+  github           : "Chiku14rta"
+  #googlescholar    : "https://scholar.google.com/citations?hl=en&user=SG0LVmYAAAAJ"
+  #orcid            : "https://orcid.org/0000-0002-4407-8681"
 
 
 # Footer
@@ -34,16 +34,16 @@ footer:
   links:
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
-      url: "https://www.linkedin.com/in/satya-prakash-nayak-b55521b1/"
+      url: "https://www.linkedin.com/in/jiban-jati/"
     - label: "Twitter"
       icon: "fab fa-fw fa-twitter"
-      url: "https://twitter.com/Satya2009rta"
+      url: ""
     - label: "Facebook"
       icon: "fab fa-fw fa-facebook-square"
-      url: "https://facebook.com/satya2009rta"
+      url: ""
     - label: "Instagram"
       icon: "fab fa-fw fa-instagram"
-      url: "https://www.instagram.com/satya.nayak59/"
+      url: "https://www.instagram.com/jiban_14_rta/"
       
 
 # Defaults
